@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# API credentials
+.env
+
+# IDE
+.idea/
+
+# Test cache
+.pytest_cache/
+
+# Raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# Git installation folder
+/Git/
